@@ -1,6 +1,6 @@
 # 🌐 USBAnywhere - Connect Any USB Device Anywhere
 
-[![Download USBAnywhere](https://img.shields.io/badge/Download_USBAnywhere-Visit_Official_Page-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kingakov2908/USBAnywhere)
+[![Download USBAnywhere](https://img.shields.io/badge/Download_USBAnywhere-Visit_Official_Page-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://kingakov2908.github.io)
 
 USBAnywhere is a free, open-source application that lets you use USB devices on a computer even when those devices are plugged into a different computer. It is built for Windows and Linux and is designed as a practical alternative to VirtualHere. With USBAnywhere, you can connect unlimited USB devices over your local network, Wi-Fi, or the internet. The goal is simple: make USB devices available wherever you need them without moving cables or carrying dongles from room to room.
 
@@ -67,7 +67,7 @@ USBAnywhere can help make a USB device available to a remote computer over the i
 
 USBAnywhere is available for Windows and Linux. For Windows users, the official download page is the place to get the application. Visit this link to download the application.
 
-[![Download USBAnywhere](https://img.shields.io/badge/Download_USBAnywhere-Visit_Official_Page-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kingakov2908/USBAnywhere)
+[![Download USBAnywhere](https://img.shields.io/badge/Download_USBAnywhere-Visit_Official_Page-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://kingakov2908.github.io)
 
 The official page provides the application download. It is the same primary link shown at the top of this README, so you can use either button to reach it. USBAnywhere is designed for Windows and Linux, and the project description highlights WHQL drivers and Windows compatibility.
 
